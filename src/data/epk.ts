@@ -216,7 +216,7 @@ export const stats: { asOf: T; items: { value: string; label: T; sub?: T }[] } =
     { value: "14 %", label: { en: "of Spotify streams added to playlists", de: "der Spotify-Streams landen in Playlists" } as T },
     { value: "1400+", label: { en: "streams in the first two and a half weeks", de: "Streams in den ersten zweieinhalb Wochen" } as T },
     { value: "4", label: { en: "algorithmic Spotify placements", de: "algorithmische Spotify-Platzierungen" } as T, sub: { en: "Release Radar, Radio, Daylist, Mixes", de: "Release Radar, Radio, Daylist, Mixes" } as T },
-    { value: "48", label: { en: "countries with listeners on Spotify", de: "Länder mit Hörern auf Spotify" } as T, sub: { en: "incl. Germany, USA, UK, Japan, Indonesia, Ukraine, Argentina, Australia", de: "u. a. Deutschland, USA, UK, Japan, Indonesien, Ukraine, Argentinien, Australien" } as T },
+    { value: "48", label: { en: "countries with listeners on Spotify", de: "Länder mit Hörern auf Spotify" } as T, sub: { en: "incl. Germany, Ukraine, UK, USA, Argentina, Japan, Indonesia, Australia", de: "u. a. Deutschland, Ukraine, UK, USA, Argentinien, Japan, Indonesien, Australien" } as T },
   ],
 };
 
