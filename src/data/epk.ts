@@ -210,11 +210,12 @@ export const presskit = {
 // Stand 11.11.2026: Spotify 918 Streams, 478 Saves, 151 Playlist-Adds, 248 Hörer; gesamt 1.024 Streams inkl. Apple 101, Deezer 7. Raten auf Spotify-Streams gerechnet. Chartmetric 11.11.: DE 88.046, weltweit 3.717.614 (aus dem EPK genommen). Spotify: Hörer in 14 Ländern.
 // Stand 12.11.2026: Spotify 1.000 Streams, 500 Saves, 153 Playlist-Adds.
 export const stats: { asOf: T; items: { value: string; label: T; sub?: T }[] } = {
-  asOf: { en: "12 November 2026", de: "12. November 2026" } as T,
+  asOf: { en: "20 November 2026", de: "20. November 2026" } as T,
   items: [
-    { value: "50 %", label: { en: "save rate on Spotify", de: "Save-Rate auf Spotify" } as T },
-    { value: "15 %", label: { en: "of Spotify streams added to playlists", de: "der Spotify-Streams landen in Playlists" } as T },
-    { value: "1000+", label: { en: "streams in the first eight days", de: "Streams in den ersten acht Tagen" } as T },
+    { value: "548", label: { en: "saves on Spotify", de: "Saves auf Spotify" } as T },
+    { value: "191", label: { en: "playlist adds on Spotify", de: "Playlist-Adds auf Spotify" } as T },
+    { value: "1400+", label: { en: "streams in the first two and a half weeks", de: "Streams in den ersten zweieinhalb Wochen" } as T },
+    { value: "4", label: { en: "algorithmic Spotify placements", de: "algorithmische Spotify-Platzierungen" } as T, sub: { en: "Release Radar, Radio, Daylist, Mixes", de: "Release Radar, Radio, Daylist, Mixes" } as T },
     { value: "14", label: { en: "countries with listeners on Spotify", de: "Länder mit Hörern auf Spotify" } as T, sub: { en: "incl. Germany, USA, UK, Japan, Ukraine, Argentina, Australia", de: "u. a. Deutschland, USA, UK, Japan, Ukraine, Argentinien, Australien" } as T },
   ],
 };
