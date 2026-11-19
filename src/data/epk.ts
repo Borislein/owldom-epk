@@ -71,12 +71,14 @@ export const formats: Record<Lang, string[]> = {
     "Download: Bandcamp, Subvert, Qobuz, iTunes",
     "Cassette: Limited Edition",
     "CD: Limited Edition with blue reflective underside",
+    "Vinyl LP: Release Date (tba)",
   ],
   de: [
     "Streaming: Spotify, Apple, Deezer, Tidal, YouTube, Amazon, Audiomack",
     "Download: Bandcamp, Subvert, Qobuz, iTunes",
     "Kassette: Limitierte Auflage",
     "CD: Limitierte Auflage mit blau-reflektierender Unterseite",
+    "Vinyl-LP: Erscheinungsdatum (tba)",
   ],
 };
 
