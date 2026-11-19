@@ -237,7 +237,7 @@ export const ui = {
     download: "Download", presskit: "Presskit", usage: ["Photos of Owldom and the cover photos by Daniel Freed may be used free of charge for editorial coverage of Owldom and this album. Please credit the photographer.", "Sensational photos courtesy of the Colin Bobb Archive. Photographer unknown. For coverage of this album only."], zip: "Download everything (ZIP)",
     numbers: "Numbers", asOf: "As of", contact: "Contact", press: "Press", booking: "Booking",
     support: "Support", supportSlogan: "Help Owldom build his hollow!", supportText: "The goal: €1,000 for the next album.", supportBtn: "Support on GoFundMe",
-    rfo: "For fans of", released: "Released", on: "on", digitalOut: "Stream & Download:", physicalOut: "Cassette & CD:", imprint: "Imprint", privacy: "Privacy",
+    rfo: "For fans of", released: "Released", on: "on", digitalOut: "Stream & Download:", physicalOut: "Cassette & CD:", vinylOut: "Vinyl LP: tba", imprint: "Imprint", privacy: "Privacy",
   },
   de: {
     switchLabel: "English", switchHref: "/",
@@ -250,6 +250,6 @@ export const ui = {
     download: "Herunterladen", presskit: "Presskit", usage: ["Fotos von Owldom und die Coverfotos von Daniel Freed dürfen für redaktionelle Berichte über Owldom und dieses Album kostenlos verwendet werden. Bitte den Fotografen nennen.", "Sensational-Fotos mit freundlicher Genehmigung des Archivs Colin Bobb. Fotograf unbekannt. Nur zur Berichterstattung über dieses Album."], zip: "Alles herunterladen (ZIP)",
     numbers: "Zahlen", asOf: "Stand", contact: "Kontakt", press: "Presse", booking: "Booking",
     support: "Unterstützen", supportSlogan: "Help Owldom build his hollow!", supportText: "Ziel: 1.000 € für das nächste Album.", supportBtn: "Auf GoFundMe unterstützen",
-    rfo: "Für Fans von", released: "Erschienen", on: "auf", digitalOut: "Stream & Download:", physicalOut: "Kassette & CD:", imprint: "Impressum", privacy: "Datenschutz",
+    rfo: "Für Fans von", released: "Erschienen", on: "auf", digitalOut: "Stream & Download:", physicalOut: "Kassette & CD:", vinylOut: "Vinyl-LP: tba", imprint: "Impressum", privacy: "Datenschutz",
   },
 };
