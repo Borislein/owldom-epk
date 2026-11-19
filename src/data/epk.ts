@@ -214,7 +214,7 @@ export const stats: { asOf: T; items: { value: string; label: T; sub?: T }[] } =
   items: [
     { value: "39 %", label: { en: "save rate on Spotify", de: "Save-Rate auf Spotify" } as T },
     { value: "14 %", label: { en: "of Spotify streams added to playlists", de: "der Spotify-Streams landen in Playlists" } as T },
-    { value: "1400+", label: { en: "streams in the first two and a half weeks", de: "organische Streams in den ersten zweieinhalb Wochen" } as T, sub: { en: "organic", de: "" } as T },
+    { value: "1400+", label: { en: "organic streams in the first two and a half weeks", de: "organische Streams in den ersten zweieinhalb Wochen" } as T },
     { value: "4", label: { en: "algorithmic Spotify placements", de: "algorithmische Spotify-Platzierungen" } as T, sub: { en: "Release Radar, Radio, Daylist, Mixes", de: "Release Radar, Radio, Daylist, Mixes" } as T },
     { value: "48", label: { en: "countries with listeners on Spotify", de: "Länder mit Hörern auf Spotify" } as T, sub: { en: "incl. Germany, Ukraine, UK, USA, Argentina, Japan, Indonesia, Australia", de: "u. a. Deutschland, Ukraine, UK, USA, Argentinien, Japan, Indonesien, Australien" } as T },
   ],
