@@ -212,7 +212,7 @@ export const presskit = {
 export const stats: { asOf: T; items: { value: string; label: T; sub?: T }[] } = {
   asOf: { en: "20 November 2026", de: "20. November 2026" } as T,
   items: [
-    { value: "548", label: { en: "saves on Spotify", de: "Saves auf Spotify" } as T },
+    { value: "39 %", label: { en: "save rate on Spotify", de: "Save-Rate auf Spotify" } as T },
     { value: "191", label: { en: "playlist adds on Spotify", de: "Playlist-Adds auf Spotify" } as T },
     { value: "1400+", label: { en: "streams in the first two and a half weeks", de: "Streams in den ersten zweieinhalb Wochen" } as T },
     { value: "4", label: { en: "algorithmic Spotify placements", de: "algorithmische Spotify-Platzierungen" } as T, sub: { en: "Release Radar, Radio, Daylist, Mixes", de: "Release Radar, Radio, Daylist, Mixes" } as T },
