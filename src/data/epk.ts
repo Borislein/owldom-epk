@@ -67,14 +67,14 @@ export const credits = [
 
 export const formats: Record<Lang, string[]> = {
   en: [
-    "Streaming: Spotify, Apple, Deezer, Tidal, YouTube, Amazon, Audiomack, Pandora, Anghami, KKBOX, QQ Music",
+    "Streaming: Spotify, Apple, Deezer, Tidal, YouTube, Amazon, Audiomack, Anghami, KKBOX, QQ Music",
     "Download: Bandcamp, Subvert, Qobuz, iTunes",
     "Cassette: Limited Edition",
     "CD: Limited Edition with blue reflective underside",
     "Vinyl LP: Release Date (tba)",
   ],
   de: [
-    "Streaming: Spotify, Apple, Deezer, Tidal, YouTube, Amazon, Audiomack, Pandora, Anghami, KKBOX, QQ Music",
+    "Streaming: Spotify, Apple, Deezer, Tidal, YouTube, Amazon, Audiomack, Anghami, KKBOX, QQ Music",
     "Download: Bandcamp, Subvert, Qobuz, iTunes",
     "Kassette: Limitierte Auflage",
     "CD: Limitierte Auflage mit blau-reflektierender Unterseite",
