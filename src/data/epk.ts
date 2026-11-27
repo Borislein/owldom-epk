@@ -209,13 +209,14 @@ export const presskit = {
 // Stand 10.11.2026: 960 Streams, 439 Saves, 148 Playlist-Adds (8.11.: 687 / 396 / 121); Chartmetric DE 146.220 -> 88.021 (8.11.: 87.952); weltweit 7.099.707 -> 3.714.470 (8.11.: 3.708.719)
 // Stand 11.11.2026: Spotify 918 Streams, 478 Saves, 151 Playlist-Adds, 248 Hörer; gesamt 1.024 Streams inkl. Apple 101, Deezer 7. Raten auf Spotify-Streams gerechnet. Chartmetric 11.11.: DE 88.046, weltweit 3.717.614 (aus dem EPK genommen). Spotify: Hörer in 14 Ländern.
 // Stand 12.11.2026: Spotify 1.000 Streams, 500 Saves, 153 Playlist-Adds.
+// Stand 27.11.2026: gesamt 1.900 Streams; Spotify 1.700 Streams, 627 Saves, 243 Playlist-Adds. Neu: Your DJ, This Is Sensational (mit Phalanx).
 export const stats: { asOf: T; items: { value: string; label: T; sub?: T }[] } = {
-  asOf: { en: "20 November 2026", de: "20. November 2026" } as T,
+  asOf: { en: "27 November 2026", de: "27. November 2026" } as T,
   items: [
-    { value: "39 %", label: { en: "save rate on Spotify", de: "Save-Rate auf Spotify" } as T },
+    { value: "37 %", label: { en: "save rate on Spotify", de: "Save-Rate auf Spotify" } as T },
     { value: "14 %", label: { en: "of Spotify streams added to playlists", de: "der Spotify-Streams landen in Playlists" } as T },
-    { value: "1500+", label: { en: "organic streams in the first two and a half weeks", de: "organische Streams in den ersten zweieinhalb Wochen" } as T },
-    { value: "4", label: { en: "algorithmic Spotify placements", de: "algorithmische Spotify-Platzierungen" } as T, sub: { en: "Release Radar, Radio, Daylist, Mixes", de: "Release Radar, Radio, Daylist, Mixes" } as T },
+    { value: "1900+", label: { en: "organic streams in the first three and a half weeks", de: "organische Streams in den ersten dreieinhalb Wochen" } as T },
+    { value: "6", label: { en: "algorithmic Spotify placements", de: "algorithmische Spotify-Platzierungen" } as T, sub: { en: "Release Radar, Radio, Daylist, Mixes, DJ, This Is Sensational", de: "Release Radar, Radio, Daylist, Mixes, DJ, This Is Sensational" } as T },
     { value: "48", label: { en: "countries with listeners on Spotify", de: "Länder mit Hörern auf Spotify" } as T, sub: { en: "incl. Germany, Ukraine, UK, USA, Argentina, Japan, Indonesia, Australia", de: "u. a. Deutschland, Ukraine, UK, USA, Argentinien, Japan, Indonesien, Australien" } as T },
   ],
 };
