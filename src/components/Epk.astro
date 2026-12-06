@@ -30,7 +30,7 @@ const em = (x: string) => x.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace
         {text.leadQuote.approved ? (
         <blockquote class="lede quote">
           <p set:html={(lang === "de" ? `„${text.leadQuote.de}“` : `“${text.leadQuote.en}”`).replace(/\n/g, "<br />")} />
-          <footer>— {text.leadQuote.by}</footer>
+          <footer>— <a href={text.leadQuote.byUrl} target="_blank" rel="noopener">{text.leadQuote.by}</a></footer>
         </blockquote>
         ) : <p class="lede">{text.oneLiner[lang]}</p>}
         <p class="facts">
