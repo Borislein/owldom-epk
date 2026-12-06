@@ -210,14 +210,14 @@ export const presskit = {
 // Stand 11.11.2026: Spotify 918 Streams, 478 Saves, 151 Playlist-Adds, 248 Hörer; gesamt 1.024 Streams inkl. Apple 101, Deezer 7. Raten auf Spotify-Streams gerechnet. Chartmetric 11.11.: DE 88.046, weltweit 3.717.614 (aus dem EPK genommen). Spotify: Hörer in 14 Ländern.
 // Stand 12.11.2026: Spotify 1.000 Streams, 500 Saves, 153 Playlist-Adds.
 // Stand 27.11.2026: gesamt 1.900 Streams; Spotify 1.700 Streams, 627 Saves, 243 Playlist-Adds. Neu: Your DJ, This Is Sensational (mit Phalanx).
-// Stand 6.12.2026: gesamt 2.124 Streams im ersten Monat; Spotify 1.950 Streams, 664 Saves, 261 Playlist-Adds. Spotify zeigt 6 von 20 Playlists (Rest vermutlich algorithmisch). 5 kuratierte Playlists, u. a. Dark Sonics of the Void, Darkest Dungeon, Oldskool Dubstep, Grime & Mumble.
+// Stand 6.12.2026: gesamt 2.124 Streams im ersten Monat; Spotify 1.950 Streams, 664 Saves, 261 Playlist-Adds. 20 algorithmische Playlists, davon 6 namentlich bekannt. 5 kuratierte Playlists, u. a. Dark Sonics of the Void, Darkest Dungeon, Oldskool Dubstep, Grime & Mumble.
 export const stats: { asOf: T; items: { value: string; label: T; sub?: T }[] } = {
   asOf: { en: "6 December 2026", de: "6. Dezember 2026" } as T,
   items: [
     { value: "34 %", label: { en: "save rate on Spotify", de: "Save-Rate auf Spotify" } as T },
     { value: "13 %", label: { en: "of Spotify streams added to playlists", de: "der Spotify-Streams landen in Playlists" } as T },
     { value: "2000+", label: { en: "organic streams in the first month", de: "organische Streams im ersten Monat" } as T },
-    { value: "6", label: { en: "algorithmic Spotify placements", de: "algorithmische Spotify-Platzierungen" } as T, sub: { en: "Release Radar, Radio, Daylist, Mixes, DJ, This Is Sensational", de: "Release Radar, Radio, Daylist, Mixes, DJ, This Is Sensational" } as T },
+    { value: "20", label: { en: "algorithmic Spotify playlists", de: "algorithmische Spotify-Playlists" } as T, sub: { en: "incl. Release Radar, Radio, Daylist, Mixes, DJ, This Is Sensational", de: "u. a. Release Radar, Radio, Daylist, Mixes, DJ, This Is Sensational" } as T },
     { value: "5", label: { en: "curated playlists", de: "kuratierte Playlists" } as T, sub: { en: "incl. Dark Sonics of the Void, Darkest Dungeon, Oldskool Dubstep, Grime & Mumble", de: "u. a. Dark Sonics of the Void, Darkest Dungeon, Oldskool Dubstep, Grime & Mumble" } as T },
     { value: "48", label: { en: "countries with listeners on Spotify", de: "Länder mit Hörern auf Spotify" } as T, sub: { en: "incl. Germany, Ukraine, UK, USA, Argentina, Japan, Indonesia, Australia", de: "u. a. Deutschland, Ukraine, UK, USA, Argentinien, Japan, Indonesien, Australien" } as T },
   ],
