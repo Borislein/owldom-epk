@@ -149,7 +149,7 @@ dt { color: var(--mist); } dd { margin: 0; }
 .quote p { margin: 0; font-style: italic; text-wrap: balance; }
 .quote footer { color: var(--mist); font-size: 0.95rem; margin-top: 6px; }
 /* Zahlen auf einer Linie, auf der Höhe der ursprünglich tieferen Werte */
-@media (min-width: 821px) { .stats { padding-top: 3.2em; } }
+@media (min-width: 821px) { .stats { padding-top: 3.2em; grid-template-columns: repeat(3, 1fr); } }
 
 /* Einklappbare lange Texte (Handy) */
 .more { margin-top: 8px; }
