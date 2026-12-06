@@ -23,7 +23,7 @@ export const links = {
   bandcampAlbumId: "2997301608",
   stores: [
     { name: "Spotify", url: "https://open.spotify.com/album/6J1eTkt7fWYiLi4LkGCdOl" },
-    { name: "Apple Music", url: "https://music.apple.com/de/album/owldom-meets-sensational-in-the-twilight-zone/6824047522" },
+    { name: "Apple Music", url: "https://music.apple.com/de/album/owldom-meets-sensational-in-the-twilight-zone/6840421531" },
     { name: "Deezer", url: "https://www.deezer.com/album/1135258901" },
     { name: "Tidal", url: "https://tidal.com/album/582513731" },
     { name: "YouTube Music", url: "https://music.youtube.com/playlist?list=OLAK5uy_lGuwmUiMDRRZCYtBlWR0ZttXZHOMM-lU0" },
@@ -34,7 +34,7 @@ export const links = {
     { name: "Bandcamp", url: "https://owldom.bandcamp.com/album/owldom-meets-sensational-in-the-twilight-zone" },
     { name: "Subvert", url: "https://www.subvert.fm/owldom/owldom-meets-sensational-in-the-twilight-zone" },
     { name: "Qobuz", url: "https://www.qobuz.com/de-de/album/owldom-meets-sensational-in-the-twilight-zone-owldom-sensational/o3blxzi1gu32w" },
-    { name: "iTunes", url: "https://music.apple.com/de/album/owldom-meets-sensational-in-the-twilight-zone/6824047522?app=itunes" },
+    { name: "iTunes", url: "https://music.apple.com/de/album/owldom-meets-sensational-in-the-twilight-zone/6840421531?app=itunes" },
   ],
   social: [
     { name: "Instagram", url: "https://instagram.com/owldom101" },
