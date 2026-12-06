@@ -94,7 +94,7 @@ export const text = {
     en: "The ultimate nerd-rap goal: Sensational finally working with a hearing-impaired producer.\nAnd it actually being good.",
     de: "Das ultimative Nerd-Rap-Ziel: Daß Sensational endlich mit einem gehörgeschädigten Producer zusammenarbeitet.\nUnd daß das dann noch gut ist.",
     by: "Karl Marx Stadt",
-    byUrl: "https://karlmarxstadt.bandcamp.com/album/1997-2001",
+    byUrl: "https://www.discogs.com/artist/228262-Karl-Marx-Stadt",
     approved: true, // TODO: vor Livegang auf false, falls Christian nicht zugestimmt hat
   } as T & { by: string; byUrl: string; approved: boolean },
   bio: {
