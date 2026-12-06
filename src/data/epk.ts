@@ -28,10 +28,7 @@ export const links = {
     { name: "Tidal", url: "https://tidal.com/album/582513731" },
     { name: "YouTube Music", url: "https://music.youtube.com/playlist?list=OLAK5uy_lGuwmUiMDRRZCYtBlWR0ZttXZHOMM-lU0" },
     { name: "Amazon Music", url: "https://music.amazon.de/albums/B0HND68F32" },
-    { name: "Audiomack", url: "https://audiomack.com/owldom-1/album/owldom-meets-sensational-in-the-twilight-zone-1" },
-    { name: "Pandora", url: "https://www.pandora.com/artist/owldom-and-sensational/owldom-meets-sensational-in-the-twilight-zone/ALh6dJlfbJvhxgg" },
-    { name: "Anghami", url: "https://play.anghami.com/album/1105719200" },
-    { name: "KKBOX", url: "https://www.kkbox.com/tw/tc/album/Wlvx2sfA7wx8qnN9ed" },
+    // { name: "Audiomack", url: "https://audiomack.com/owldom-1/album/owldom-meets-sensational-in-the-twilight-zone-1" },
   ],
   downloads: [
     { name: "Bandcamp", url: "https://owldom.bandcamp.com/album/owldom-meets-sensational-in-the-twilight-zone" },
