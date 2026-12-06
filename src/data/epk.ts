@@ -5,6 +5,7 @@ type T = Record<Lang, string>;
 export const release = {
   artist: "Owldom",
   artists: ["Owldom", "Sensational"],
+  artistUrls: { Sensational: "https://www.discogs.com/artist/23930-Sensational" } as Record<string, string>,
   title: ["Owldom Meets Sensational", "In The Twilight Zone"],
   catNum: "ZTMSZ001",
   label: "Zeitmasz",
